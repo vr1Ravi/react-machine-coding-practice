@@ -1,0 +1,9 @@
+const NOTIFICATION_TYPE = {
+  success: "success",
+  alert: "alert",
+  info: "info",
+  error: "error"
+} as const;
+
+* By adding "as const", TypeScript converts the object into a deep readonly literal object, so if we do typeof NOTIFICATION_TYPE.success
+will be equals to "success" not string;
